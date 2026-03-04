@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.card {
+    max-width: 550px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    color: white;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-weight: bold;
+}
+
+.tabs .active {
+    background: white;
+    color: #4e73df;
+}
+
+.calendar-section input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.calculate-btn {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background: white;
+    color: #4e73df;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+}
+
+.box span {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.error {
+    margin-top: 15px;
+    color: #ffdddd;
+}
+
+@media(max-width:500px){
+    .result { flex-direction: column; }
+}
+
+/* Floating Visitor Card */
+.visitor-card {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 220px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    color: white;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    z-index: 999;
+    animation: fadeIn 1s ease;
+}
+
+.visitor-header {
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #00ff6a;
+    border-radius: 50%;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+.visitor-number {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.visitor-text {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile Responsive */
+@media(max-width: 600px){
+    .visitor-card {
+        width: 160px;
+        padding: 15px;
+        top: 10px;
+        right: 10px;
+    }
+
+    .visitor-number {
+        font-size: 20px;
+    }
+}
+
+/* Glass Footer - Center Bottom */
+.glass-footer {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    z-index: 1000;
+}
+
+.footer-box {
+    padding: 10px 25px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: white;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Small subtle animation */
+.footer-box:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .footer-box {
+        font-size: 11px;
+        padding: 8px 18px;
+    }
+}
